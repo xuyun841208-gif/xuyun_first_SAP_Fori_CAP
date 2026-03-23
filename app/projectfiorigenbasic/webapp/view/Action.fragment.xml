@@ -1,0 +1,11 @@
+<core:FragmentDefinition xmlns="sap.m"  xmlns:core="sap.ui.core" >  
+<ActionSheet id="Action" title="Actions">  
+<buttons>
+ <Button id="_ActionButton1" icon="sap-icon://add" text="view" press="onActionViewPressed" />
+ <Button id="_ActionButton2" icon="sap-icon://delete"  text="delete" press="onActionDeletePressed" />
+ <Button id="_ActionButton3" icon="sap-icon://edit"  text="edit" press="onActionEditPressed" />
+ </buttons>
+</ActionSheet>  
+</core:FragmentDefinition> 
+
+

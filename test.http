@@ -1,0 +1,26 @@
+###
+#
+#
+
+GET http://localhost:4004/odata/v4/Employee/Employees
+
+###
+GET http://localhost:4004/odata/v4/Employee/Employees(5099166B-B6BA-47E5-893C-4128AE449F5A)
+
+###
+POST http://localhost:4004/odata/v4/Employee/Employees
+Content-Type: application/json
+
+{
+    "name" : "bbbb",
+    "dept" : "depart5"
+}
+
+###
+PATCH http://localhost:4004/odata/v4/Employee/Employees(5099166B-B6BA-47E5-893C-4128AE449F5A)
+Content-Type: application/json
+
+{
+    "name" : "bbbbmodify",
+    "dept" : "depart5modify"
+}
